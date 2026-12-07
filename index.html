@@ -1,0 +1,189 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Site Shielding | Smart Infrastructure</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->A
+    <header class="navbar">
+        <div class="logo">
+            <span>🛡</span> SITE SHIELDING
+        </div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#features">Features</a>
+            <a href="#dashboard">Dashboard</a>
+        </nav>
+
+        <a href="#dashboard" class="nav-btn">Explore System ↗</a>
+    </header>
+
+    <!-- HERO -->
+    <section id="home" class="hero">
+
+        <div class="hero-content">
+
+            <p class="tagline">
+                ● NEXT GENERATION WEBSITE PROTECTION
+            </p>
+
+            <h1>
+                Your Website.<br>
+                <span>Always Protected.</span>
+            </h1>
+
+            <p class="hero-description">
+                Intelligent server monitoring and backup
+                infrastructure designed to keep websites
+                available, even when unexpected failures occur.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#dashboard" class="primary-btn">
+                    Explore Dashboard →
+                </a>
+
+                <a href="#about" class="secondary-btn">
+                    Discover More
+                </a>
+            </div>
+
+        </div>
+
+        <div class="hero-card">
+
+            <div class="card-heading">
+                <span>Infrastructure Overview</span>
+                <span class="online">● DEMO</span>
+            </div>
+
+            <div class="server">
+                <div class="server-icon">🖥️</div>
+                <div>
+                    <h3>Main Server</h3>
+                    <p>Primary Infrastructure</p>
+                </div>
+                <span class="status">ONLINE</span>
+            </div>
+
+            <div class="server">
+                <div class="server-icon">☁️</div>
+                <div>
+                    <h3>Backup Server</h3>
+                    <p>Standby Infrastructure</p>
+                </div>
+                <span class="status standby">STANDBY</span>
+            </div>
+
+            <div class="monitor-line"></div>
+
+            <div class="card-footer">
+                <span>System Monitoring</span>
+                <span>Simulation Preview</span>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="content-section">
+
+        <p class="section-tag">ABOUT OUR PROJECT</p>
+
+        <h2>Protection Beyond Limits.</h2>
+
+        <p>
+            Site Shielding is a website availability
+            solution concept that uses server monitoring
+            and backup infrastructure to reduce downtime
+            caused by server failures and unexpected traffic.
+        </p>
+
+    </section>
+
+    <!-- FEATURES -->
+    <section id="features" class="content-section">
+
+        <p class="section-tag">OUR CAPABILITIES</p>
+
+        <h2>Built for Reliability.</h2>
+
+        <div class="feature-grid">
+
+            <div class="feature-card">
+                <h3>⚡ Traffic Monitoring</h3>
+                <p>Observe incoming website traffic and identify unusual load.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>🖥️ Backup Infrastructure</h3>
+                <p>Keep standby infrastructure available for continuity.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>🛡️ Server Protection</h3>
+                <p>Monitor server health and reduce unexpected downtime.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- DASHBOARD -->
+    <section id="dashboard" class="content-section dashboard">
+
+        <p class="section-tag">SYSTEM CONTROL</p>
+
+        <h2>Infrastructure Dashboard</h2>
+
+        <div class="dashboard-grid">
+
+            <div class="feature-card">
+                <h3>Main Server</h3>
+                <p id="mainStatus">ONLINE</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>Backup Server</h3>
+                <p id="backupStatus">STANDBY</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>Traffic Status</h3>
+                <p id="trafficStatus">NORMAL</p>
+            </div>
+
+        </div>
+
+        <button id="simulateBtn" class="primary-btn">
+            Simulate Server Failure
+        </button>
+
+        <p id="message">
+            All systems operating normally.
+        </p>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <h3>SITE SHIELDING</h3>
+        <p>Smart Protection. Reliable Availability.</p>
+        <p>College Project | 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
