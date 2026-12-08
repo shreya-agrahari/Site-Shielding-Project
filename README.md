@@ -1,4 +1,4 @@
-🛡️ Site Shielding
+f🛡️ Site Shielding
 
 A Web-Based Server Status Monitoring and Failover Simulation System
 
@@ -80,16 +80,17 @@ Site-Shielding-Project/
 6. Observe the simulated status changes.
 7. Click Restore Main Server to return to normal status.
 
-👥 Team Members and Responsibilities
+## Team Members
 
-S. No.| Name| Class Roll No.| College ID| Assigned Role
-1| Kshitij Giri| B2-28| 2601765| Project Leader
-2| Shreya Agrahari| B2-53| 2601849| Frontend Developer
-3| Jhanvi Sinha| B2-65| 2601373| JavaScript Developer
-4| Lakshya Gupta| B2-66| 2602073| UI/UX Designer
-5| Aryaman| B2-64| 2602184| Documentation & Research
-6| Harshit Kumar Gautam| B2-26| 2600928| Tester
-7| Aditya Narayan| B2-02| 2602460| System Design & Security Research
+| Name | Roll No. | College ID | Role |
+|---|---|---|---|
+| Kshitij Giri | B2-28 | 2601765 | Project Leader |
+| Shreya Agrahari | B2-53 | 2601849 | Frontend Developer |
+| Jhanvi Sinha | B2-65 | 2601373 | JavaScript Developer |
+| Lakshya Gupta | B2-66 | 2602073 | UI/UX Designer |
+| Aryaman | B2-64 | 2602184 | Documentation & Research |
+| Harshit Kumar Gautam | B2-26 | 2600928 | Tester |
+| Aditya Narayan | B2-02 | 2602460 | System Design & Security Research |
 
 🎓 Project Information
 
